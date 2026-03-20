@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_dark">#080B10</color>
+    <color name="primary_green">#00D100</color>
+    <color name="input_bg">#0D131A</color>
+    <color name="input_border">#1C252E</color>
+    <color name="text_gray">#8E969F</color>
+    <color name="logo_glow">#2000D100</color>
+
+    <color name="card_bg">#0D131A</color>
+    <color name="card_dark">#121821</color>
+    <color name="purple_glow">#408B5CF6</color>
+    <color name="purple_main">#8B5CF6</color>
+    <color name="blue_glow">#4006B6D4</color>
+    <color name="blue_main">#06B6D4</color>
+    <color name="orange_glow">#40F59E0B</color>
+    <color name="orange_main">#F59E0B</color>
+    <color name="magenta_glow">#40D946EF</color>
+    <color name="magenta_main">#D946EF</color>
+    <color name="gray_main">#64748B</color>
+    <color name="gray_glow">#4064748B</color>
+    <color name="red_accent">#FF3B30</color>
+</resources>

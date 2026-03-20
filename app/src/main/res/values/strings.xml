@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">NEXO</string>
+    <string name="nexo">NEXO</string>
+    <string name="welcome_back">Bienvenido de vuelta</string>
+    <string name="subtitle">Ingresa a tu cuenta para continuar</string>
+    <string name="email_hint">Correo electronico</string>
+    <string name="password_hint">Contrasena</string>
+    <string name="forgot_password">Olvidaste tu contrasena?</string>
+    <string name="login_button">Iniciar Sesion</string>
+    <string name="use_biometrics">Usar biometricos</string>
+    <string name="or_divider">o</string>
+    <string name="no_account">No tienes cuenta? </string>
+    <string name="create_account">Crear cuenta</string>
+
+    <string name="title_create_account">Crear Cuenta</string>
+    <string name="subtitle_create_account">Unete a NEXO Tech Support</string>
+    <string name="name_hint">Nombre completo</string>
+    <string name="continue_button">Continuar</string>
+    <string name="already_have_account">Ya tienes cuenta? </string>
+    <string name="login_link">Iniciar sesion</string>
+
+    <string name="profile_title">Mi Perfil</string>
+    <string name="premium_client">Cliente Premium</string>
+    <string name="default_phone">+52 555 123 4567</string>
+    <string name="stats_completed">Completados</string>
+    <string name="options_label">Opciones</string>
+    <string name="history_title">Historial de servicios</string>
+    <string name="history_subtitle">Ver todos tus servicios</string>
+    <string name="appointments_title">Citas agendadas</string>
+    <string name="appointments_subtitle">Gestiona tus citas</string>
+    <string name="notifications_title">Notificaciones</string>
+    <string name="notifications_subtitle">Configura tus alertas</string>
+    <string name="security_title">Seguridad</string>
+    <string name="security_subtitle">Contrasena y privacidad</string>
+    <string name="help_title">Ayuda y soporte</string>
+    <string name="help_subtitle">Centro de ayuda</string>
+    <string name="config_title">Configuracion</string>
+    <string name="config_subtitle">Preferencias de la app</string>
+    <string name="logout_button">Cerrar Sesion</string>
+    <string name="app_version">NEXO Tech Support v2.0.0</string>
+</resources>
